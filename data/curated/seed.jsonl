@@ -1,0 +1,10 @@
+{"input": "set the temperature to 22 degrees", "output": {"intent": "set_climate", "slots": {"temperature": 22, "unit": "celsius"}, "confidence": "high"}}
+{"input": "make it warmer in here", "output": {"intent": "set_climate", "slots": {"direction": "up"}, "confidence": "high"}}
+{"input": "turn the AC off", "output": {"intent": "set_climate", "slots": {"fan_speed": 0}, "confidence": "high"}}
+{"input": "navigate to the nearest Tesla supercharger", "output": {"intent": "navigate_to", "slots": {"destination": "nearest Tesla supercharger"}, "confidence": "high"}}
+{"input": "take me home and avoid tolls", "output": {"intent": "navigate_to", "slots": {"destination": "home", "avoid": "tolls"}, "confidence": "high"}}
+{"input": "play some Daft Punk on Spotify", "output": {"intent": "play_media", "slots": {"query": "Daft Punk", "media_type": "music", "source": "spotify"}, "confidence": "high"}}
+{"input": "how much battery do I have left", "output": {"intent": "vehicle_status", "slots": {"metric": "battery"}, "confidence": "high"}}
+{"input": "call mom", "output": {"intent": "make_call", "slots": {"contact": "mom"}, "confidence": "high"}}
+{"input": "turn the volume up", "output": {"intent": "adjust_setting", "slots": {"setting": "volume", "direction": "up"}, "confidence": "high"}}
+{"input": "what is the capital of France", "output": {"intent": "unknown", "slots": {}, "confidence": "high"}}
