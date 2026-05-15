@@ -90,4 +90,6 @@ MIT. See [`LICENSE`](LICENSE).
 
 ## Author
 
-Saman Mahmoodi — [LinkedIn](https://www.linkedin.com/in/saman-mahmoodi) · [Email](mailto:sam.mahmoodi@outlook.com)
+Saman Mahmoodi — [LinkedIn](https://www.linkedin.com/in/sam-mahmoodi)
+
+
