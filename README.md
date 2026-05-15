@@ -5,6 +5,64 @@
 <!-- TODO: replace with a real GIF of the dashboard reacting to commands -->
 ![demo](docs/img/demo.gif)
 
+
+## Project structure
+```
+auto-intent-llm/
+├── README.md
+├── LICENSE
+├── .gitignore
+├── Makefile
+├── requirements.txt
+├── pyproject.toml
+├── docs/
+│   ├── design.md
+│   ├── schema.md
+│   ├── data.md
+│   ├── training.md
+│   └── evaluation.md
+├── data/
+│   ├── curated/
+│   │   ├── seed.jsonl
+│   │   └── test.jsonl
+│   ├── synthetic/
+│   ├── splits/
+│   └── scripts/
+│       ├── generate_synthetic.py
+│       ├── validate.py
+│       └── build_splits.py
+├── training/
+│   ├── configs/
+│   │   └── qwen_r16.yaml
+│   ├── scripts/
+│   │   ├── train_lora.py
+│   │   └── merge_lora.py
+│   └── checkpoints/        # gitignored
+├── models/
+│   ├── base/               # gitignored
+│   ├── gguf/               # gitignored except intent.gbnf
+│   └── intent.gbnf
+├── eval/
+│   ├── harness/
+│   │   ├── metrics.py
+│   │   ├── runner.py
+│   │   └── backends/
+│   │       ├── base.py
+│   │       ├── hf_zeroshot.py
+│   │       ├── hf_lora.py
+│   │       └── llamacpp.py
+│   └── results/
+├── backend/
+│   └── app/
+│       ├── main.py
+│       └── model.py
+├── frontend/               # Vite + React + Tailwind
+├── benchmark/
+│   ├── CMakeLists.txt
+│   └── bench.cpp
+└── notebooks/
+```
+
 ## Headline result
 
 <!-- TODO: fill in once Phase 5 is complete -->
